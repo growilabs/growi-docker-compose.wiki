@@ -1,7 +1,7 @@
 Note
 ----
 
-This document is written for the users who using `weseek/crowi-plus:2` docker image.
+This document is written for the users who using `weseek/crowi-plus` 1.x or 2.x docker image.
 
 By following the procedure below, you can transfer to GROWI while keeping data.
 
