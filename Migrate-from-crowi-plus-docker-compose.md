@@ -1,3 +1,13 @@
+Note
+----
+
+This document is written for the users who using `weseek/crowi-plus:2` docker image.
+
+By following the procedure below, you can transfer to GROWI while keeping data.
+
+1. **DO NOT EDIT** `docker-compose.yml`.
+1. Edit `Dockerfile` only.
+
 Dockerfile
 ----------
 
@@ -41,4 +51,8 @@ Dockerfile
         # you must rebuild if install plugin at least one
         #RUN npm run build:prod
         ```
+
+Start
+-----
+
 1. `docker-compose up`
